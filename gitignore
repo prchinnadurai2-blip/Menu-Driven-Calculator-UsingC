@@ -1,0 +1,16 @@
+# Compiled program files
+*.exe
+*.o
+*.out
+
+# Code::Blocks generated files
+bin/
+obj/
+*.cbp
+*.depend
+*.layout
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
